@@ -37,3 +37,7 @@ BALENA_API_TOKEN=test-token MCP_HTTP_AUTH_TOKEN=local-test-token \
 ```
 
 The default host is `127.0.0.1` and the default port is `3000`. A public bind requires `MCP_HTTP_ALLOWED_HOSTS`; terminate TLS at a reverse proxy. HTTP requests to `/mcp` require the bearer token even on localhost.
+
+## Homelab CI runners
+
+General CI jobs run in the `homelab-public` organization runner group. Public repositories never use `homelab-private`. Existing private deployment boundaries are preserved. A matching online runner must be available; otherwise jobs queue. Publishing jobs with provider-specific runner requirements are reviewed separately.
